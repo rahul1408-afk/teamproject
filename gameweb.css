@@ -1,0 +1,195 @@
+:root {
+    --primary: #6366f1;
+    --bg: #050505;
+    --card-bg: #121214;
+    --gold: #d4af37;
+    --text: #e2e2e2;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: whitesmoke;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header {
+    background: #000;
+    border-bottom: 1px solid #1a1a1a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 4%;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 50px;
+    color: #6366f1;
+    font-weight: 700;
+}
+
+.cart-trigger {
+    cursor: pointer;
+    background: #1a1a1a;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 8px;
+}
+
+.category-nav { padding-bottom: 15px; }
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+.nav-links a:hover { color: #fff; }
+
+/* --- Section Header --- */
+.content-wrapper { padding: 40px 4%; }
+
+.section-header {
+    margin-bottom: 25px;
+}
+
+.section-header h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.4rem;
+    margin: 0;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.accent-line {
+    width: 50px;
+    height: 3px;
+    background: var(--primary);
+    margin-top: 8px;
+}
+
+/* --- Grid --- */
+.game-grid-6 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+}
+
+.game-card {
+    background: black;
+    border: 1px solid #1a1a1a;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover { 
+    transform: translateY(-5px); border-color: #333; 
+}
+
+.image-box {
+     width: 100%; aspect-ratio: 1 / 1; overflow: hidden;
+     }
+
+.game-img {
+     width: 100%; height: 100%; object-fit: cover; transition: 0.2s; 
+    }
+
+.game-card:hover .game-img {
+     transform: scale(1.1);
+     }
+
+.pre-owned-tag {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    background: var(--gold);
+    font-size: 0.55rem;
+    padding: 2px 8px;
+    font-weight: bold;
+    color: #000;
+    z-index: 5;
+}
+
+.game-info {
+     padding: 12px;
+     }
+
+.game-info h4 {
+    font-size: 0.65rem;
+    margin: 0 0 5px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.price { font-size: 0.9rem; font-weight: bold; display: block; margin-bottom: 8px; }
+
+.add-btn {
+    width: 100%;
+    background: #222;
+    border: 1px solid #333;
+    color: #fff;
+    font-size: 0.6rem;
+    padding: 7px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.add-btn:hover { background: var(--primary); }
+
+
+.cart-sidebar {
+    position: fixed;
+    right: -320px;
+    top: 0;
+    width: 300px;
+    height: 100%;
+    background: #0a0a0b;
+    border-left: 1px solid #1a1a1a;
+    transition: 0.3s ease-in-out;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-sidebar.active {
+     right: 0;
+     }
+.cart-header { 
+    padding: 20px; display: flex; justify-content: space-between; border-bottom: 1px solid #1a1a1a;
+ }
+.close-cart { 
+    background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer;
+ }
+.cart-items-container {
+     flex: 1; overflow-y: auto; padding: 20px;
+     }
+.cart-footer {
+     padding: 20px; border-top: 1px solid #1a1a1a; 
+    }
+.total-row {
+     display: flex; justify-content: space-between; margin-bottom: 20px; font-weight: bold;
+     }
+.checkout-btn {
+     width: 100%; padding: 12px; background: var(--primary); color: #fff; border: none; font-weight: bold; cursor: pointer; 
+    }

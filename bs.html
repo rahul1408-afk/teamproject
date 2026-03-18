@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Arc-Horizon | Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="gameweb.css">
+</head>
+<body>
+
+    <header>
+        <nav class="top-nav">
+            <div class="logo">Game Arc-Horizon</div>
+            <div class="cart-trigger" onclick="toggleCart()">
+                <span class="cart-label">Cart</span>
+                <span id="cart-count">0</span>
+            </div>
+        </nav>
+        
+        <nav class="category-nav">
+            <ul class="nav-links">
+                <li><a href="Gameweb.html">Home</a></li>
+                <li><a href="pcoming.html">Upcoming</a></li>
+                <li><a href="bs.html">Best Seller</a></li>
+                <li><a href="consoles.html">Consoles</a></li>
+                <li><a href="#">Limited Sale</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        
+        <div class="section-header">
+            <h2>Best Seller</h2>
+            <div class="accent-line"></div>
+        </div>
+
+        <div class="game-grid-6">
+            <div class="game-card">
+                <div class="pre-owned-tag">Pre Owned</div>
+                <div class="image-box"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b6/Minecraft_2024_cover_art.png/250px-Minecraft_2024_cover_art.png" alt="Game 1" class="game-img"></div>
+                <div class="game-info"><h4>Minecraft</h4><span class="price">$39</span><button class="add-btn" onclick="addToCart('Ghost of Tsushima', 39)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Battlefield_6_cover_art.jpg/250px-Battlefield_6_cover_art.jpg" alt="Game 2" class="game-img"></div>
+                <div class="game-info"><h4>Battlefield 6</h4><span class="price">$59</span><button class="add-btn" onclick="addToCart('Elden Ring', 59)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" alt="Game 3" class="game-img"></div>
+                <div class="game-info"><h4>Grand Theft Auto V</h4><span class="price">$69</span><button class="add-btn" onclick="addToCart('Spider-Man 2', 69)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="https://m.media-amazon.com/images/I/71C9pOGlKtL._AC_UF1000,1000_QL80_.jpg" alt="Game 4" class="game-img"></div>
+                <div class="game-info"><h4>Mario Kart 8 Deluxe</h4><span class="price">$29</span><button class="add-btn" onclick="addToCart('God of War', 29)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-sFQyKNESTiCrXXWRaNExifj-B7y4vDXrhA&s" alt="Game 5" class="game-img"></div>
+                <div class="game-info"><h4>God of War Ragnarök</h4><span class="price">$44</span><button class="add-btn" onclick="addToCart('Cyberpunk 2077', 44)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScdYv-LPZoxrfPaBTWaKDFak2fSS7Wkziepg&s" alt="Game 6" class="game-img"></div>
+                <div class="game-info"><h4>Red Dead Redemption 2</h4><span class="price">$49</span><button class="add-btn" onclick="addToCart('Final Fantasy VII', 49)">Add to Cart</button></div>
+            </div>
+
+            <div class="game-card">
+                <div class="image-box"><img src="https://m.media-amazon.com/images/I/718+3ZWokmL.jpg" alt="Game 7" class="game-img"></div>
+                <div class="game-info"><h4>Black Myth: Wukong</h4><span class="price">$54</span><button class="add-btn" onclick="addToCart('DualShock 4', 54)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREwtVs0ASj9v4oQuPd8LNCMPtPqdGiqC16Zg&s" alt="Game 8" class="game-img"></div>
+                <div class="game-info"><h4>Spider-Man 2</h4><span class="price">$30</span><button class="add-btn" onclick="addToCart('Halo Infinite', 30)">Add to Cart</button></div>
+            </div>
+        <!----
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 9" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$50</span><button class="add-btn" onclick="addToCart('Resident Evil 4', 50)">Add to Cart</button></div>
+            </div>
+           <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 10" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$45</span><button class="add-btn" onclick="addToCart('Horizon Forbidden West', 45)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 11" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$60</span><button class="add-btn" onclick="addToCart('Tekken 8', 60)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 12" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$35</span><button class="add-btn" onclick="addToCart('Ratchet & Clank', 35)">Add to Cart</button></div>
+            </div>
+
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 13" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$70</span><button class="add-btn" onclick="addToCart('Call of Duty', 70)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 14" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$40</span><button class="add-btn" onclick="addToCart('Assassin\'s Creed', 40)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 15" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$55</span><button class="add-btn" onclick="addToCart('The Last of Us', 55)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 16" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$65</span><button class="add-btn" onclick="addToCart('FIFA 24', 65)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 17" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$45</span><button class="add-btn" onclick="addToCart('Red Dead Redemption 2', 45)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="" alt="Game 18" class="game-img"></div>
+                <div class="game-info"><h4></h4><span class="price">$25</span><button class="add-btn" onclick="addToCart('The Witcher 3', 25)">Add to Cart</button></div>
+            </div>
+
+            <div class="game-card">
+                <div class="image-box"><img src="game19.jpg" alt="Game 19" class="game-img"></div>
+                <div class="game-info"><h4>Monster Hunter</h4><span class="price">$38</span><button class="add-btn" onclick="addToCart('Monster Hunter', 38)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="game20.jpg" alt="Game 20" class="game-img"></div>
+                <div class="game-info"><h4>Dark Souls 3</h4><span class="price">$30</span><button class="add-btn" onclick="addToCart('Dark Souls 3', 30)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="game21.jpg" alt="Game 21" class="game-img"></div>
+                <div class="game-info"><h4>Grand Theft Auto V</h4><span class="price">$20</span><button class="add-btn" onclick="addToCart('Grand Theft Auto V', 20)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="game22.jpg" alt="Game 22" class="game-img"></div>
+                <div class="game-info"><h4>Street Fighter 6</h4><span class="price">$55</span><button class="add-btn" onclick="addToCart('Street Fighter 6', 55)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="game23.jpg" alt="Game 23" class="game-img"></div>
+                <div class="game-info"><h4>Mortal Kombat 1</h4><span class="price">$60</span><button class="add-btn" onclick="addToCart('Mortal Kombat 1', 60)">Add to Cart</button></div>
+            </div>
+            <div class="game-card">
+                <div class="image-box"><img src="game24.jpg" alt="Game 24" class="game-img"></div>
+                <div class="game-info"><h4>Sekiro</h4><span class="price">$40</span><button class="add-btn" onclick="addToCart('Sekiro', 40)">Add to Cart</button></div>
+            </div> -->
+        </div>
+    </main>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div id="cart-items" class="cart-items-container"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Total</span><span id="cart-total">$0</span></div>
+            <button class="checkout-btn">Checkout Now</button>
+        </div>
+    </div>
+
+    <script src="gameweb.js"></script>
+</body>
+</html>
